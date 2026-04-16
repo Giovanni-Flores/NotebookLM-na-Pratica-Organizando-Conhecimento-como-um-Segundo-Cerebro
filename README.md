@@ -1,0 +1,2 @@
+# NotebookLM-na-Pratica-Organizando-Conhecimento-como-um-Segundo-Cerebro
+Criar um “segundo cérebro” no NotebookLM pode ir além de organizar informações — pode se tornar um exercício filosófico inspirado, neste projeto, em Søren Kierkegaard. Em vez de apenas armazenar conhecimento de forma objetiva, a proposta é construir um sistema que reflita sua experiência subjetiva, suas dúvidas, escolhas e interpretações pessoais.
